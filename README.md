@@ -7,8 +7,6 @@
 ## 📖 Overview
 This portfolio serves as the central index for the computational ecosystem developed during my PhD. The work establishes a novel, end-to-end pipeline for the volumetric reconstruction and quantitative analysis of gastric anatomy using high-resolution micro-computed tomography (μCT).
 
-Each section below links to the dedicated repository for that specific stage of the pipeline.
-
 ## 📂 Research Modules
 
 ### 1. Image Acquisition & Preprocessing
